@@ -4,7 +4,7 @@ import { DitherField } from "@/components/ui/dither-field";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { ContactForm } from "@/components/contact/contact-form";
 import { COMPANY_CONTACT } from "@/data/company";
-import { MessageSquare, Mail, MapPin, ShieldCheck } from "lucide-react";
+import { MessageSquare, Mail, MapPin, ShieldCheck, Phone } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Contact | CyberSlayerCorpz",
@@ -90,6 +90,20 @@ export default function ContactPage() {
                   </a>
                 </div>
               </div>
+
+              {COMPANY_CONTACT.phone && (
+                <div className="flex items-center gap-3">
+                  <span className="grid size-8 place-items-center rounded-lg border border-white/10 bg-white/[0.02] text-white/60">
+                    <Phone className="size-4" />
+                  </span>
+                  <div className="flex flex-col">
+                    <span className="text-[11px] text-white/40 uppercase tracking-wider">Phone</span>
+                    <a href={`tel:${COMPANY_CONTACT.phone.replace(/\s+/g, "")}`} className="text-sm text-white hover:text-accent-orange transition-colors">
+                      {COMPANY_CONTACT.phone}
+                    </a>
+                  </div>
+                </div>
+              )}
 
               <div className="flex items-center gap-3">
                 <span className="grid size-8 place-items-center rounded-lg border border-white/10 bg-white/[0.02] text-white/60">

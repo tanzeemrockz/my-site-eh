@@ -38,12 +38,18 @@ export function Footer() {
             Independent Software Studio. Building modern webpages, digital
             products, and inquiry systems for growing businesses.
           </p>
-          <div className="mt-2">
+          <div className="mt-2 flex flex-col gap-1">
             <a
               href="mailto:me@tanzeem.xyz"
-              className="text-xs text-white/40 transition-colors hover:text-white"
+              className="w-fit text-xs text-white/40 transition-colors hover:text-white"
             >
               me@tanzeem.xyz
+            </a>
+            <a
+              href="tel:+917667271516"
+              className="w-fit text-xs text-white/40 transition-colors hover:text-white"
+            >
+              +91 76672 71516
             </a>
           </div>
         </div>

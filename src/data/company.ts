@@ -12,6 +12,7 @@ export type CompanyContact = {
 export const COMPANY_CONTACT: CompanyContact = {
   name: "CyberSlayerCorpz",
   email: "me@tanzeem.xyz",
+  phone: "+91 76672 71516",
   whatsapp: "+91 76672 71516",
   instagram: "https://www.instagram.com/cyberslayercorpz",
   github: "https://github.com/tanzeemrockz",

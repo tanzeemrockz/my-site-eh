@@ -1,4 +1,4 @@
-import { ArrowUpRight, Mail } from "lucide-react";
+import { ArrowUpRight, Mail, Phone } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { Button } from "@/components/ui/button";
 import { DitherField } from "@/components/ui/dither-field";
@@ -19,6 +19,7 @@ export function CTASection({
   buttonHref?: string;
 }) {
   const email = COMPANY_CONTACT.email;
+  const phone = COMPANY_CONTACT.phone;
 
   return (
     <section className="py-24 sm:py-32">
@@ -62,6 +63,18 @@ export function CTASection({
                     </span>
                     <ArrowUpRight className="size-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </a>
+                  {phone && (
+                    <a
+                      href={`tel:${phone.replace(/\s+/g, "")}`}
+                      className="group flex items-center justify-between gap-4 rounded-full border border-white/10 px-5 py-3 text-sm text-fg-muted transition-colors hover:border-white/25 hover:text-fg"
+                    >
+                      <span className="flex min-w-0 items-center gap-2.5 truncate">
+                        <Phone className="size-4" strokeWidth={1.75} />
+                        {phone}
+                      </span>
+                      <ArrowUpRight className="size-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                    </a>
+                  )}
                 </>
               )}
             </div>
