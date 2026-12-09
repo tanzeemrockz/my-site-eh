@@ -6,25 +6,28 @@ import { Footer } from "@/components/footer/footer";
 export const metadata: Metadata = {
   metadataBase: new URL("https://tanzeem.xyz"),
   title: {
-    default: "Mohamed Tanzeem I | CyberSlayerCorpz | tanzeem.xyz",
-    template: "%s | Mohamed Tanzeem I | CyberSlayerCorpz",
+    default: "Tanzeem | Mohamed Tanzeem I | CyberSlayerCorpz",
+    template: "%s | Tanzeem",
   },
   description:
-    "Personal website and indie engineering studio of Mohamed Tanzeem I (CyberSlayerCorpz). High performance software, AI systems, interactive 3D, and low-spec optimization.",
+    "Tanzeem (Mohamed Tanzeem I) is a software engineer and founder of CyberSlayerCorpz in Chennai, India. Building sub-second web apps, AI systems, interactive 3D, and WhatsApp ordering platforms.",
   keywords: [
+    "Tanzeem",
+    "Tanzeem developer",
+    "Tanzeem Chennai",
+    "Mohamed Tanzeem",
     "Mohamed Tanzeem I",
-    "CyberSlayerCorpz",
     "tanzeem.xyz",
+    "tanzeemrockz",
+    "CyberSlayerCorpz",
     "Web Development Chennai",
     "Next.js Developer India",
     "AI Systems",
     "Interactive 3D",
-    "WhatsApp Ordering Websites",
-    "Indie Software Studio",
   ],
-  authors: [{ name: "Mohamed Tanzeem I", url: "https://tanzeem.xyz" }],
-  creator: "Mohamed Tanzeem I",
-  publisher: "CyberSlayerCorpz",
+  authors: [{ name: "Tanzeem", url: "https://tanzeem.xyz" }],
+  creator: "Tanzeem",
+  publisher: "Tanzeem",
   alternates: {
     canonical: "/",
   },
@@ -32,16 +35,16 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: "https://tanzeem.xyz",
-    siteName: "CyberSlayerCorpz | tanzeem.xyz",
-    title: "Mohamed Tanzeem I | CyberSlayerCorpz",
+    siteName: "Tanzeem",
+    title: "Tanzeem | Mohamed Tanzeem I | CyberSlayerCorpz",
     description:
-      "Independent Software Studio building sub-second webpages, digital products, AI systems, and direct WhatsApp inquiry systems.",
+      "Tanzeem (Mohamed Tanzeem I) - Independent Software Engineer & Founder of CyberSlayerCorpz. Sub-second web apps, AI systems, and interactive 3D.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mohamed Tanzeem I | CyberSlayerCorpz",
+    title: "Tanzeem | Mohamed Tanzeem I | CyberSlayerCorpz",
     description:
-      "Independent Software Studio building sub-second webpages, digital products, AI systems, and direct WhatsApp inquiry systems.",
+      "Tanzeem (Mohamed Tanzeem I) - Independent Software Engineer & Founder of CyberSlayerCorpz.",
   },
   robots: {
     index: true,
@@ -65,9 +68,20 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebSite",
+      "@id": "https://tanzeem.xyz/#website",
+      url: "https://tanzeem.xyz",
+      name: "Tanzeem",
+      alternateName: ["Mohamed Tanzeem I", "tanzeem.xyz", "CyberSlayerCorpz"],
+      publisher: {
+        "@id": "https://tanzeem.xyz/#person",
+      },
+    },
+    {
       "@type": "Person",
       "@id": "https://tanzeem.xyz/#person",
-      name: "Mohamed Tanzeem I",
+      name: "Tanzeem",
+      alternateName: ["Mohamed Tanzeem I", "tanzeemrockz"],
       url: "https://tanzeem.xyz",
       email: "me@tanzeem.xyz",
       telephone: "+91 76672 71516",
